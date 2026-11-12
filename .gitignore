@@ -1,0 +1,17 @@
+!.gitignore
+!.mailmap
+# compiled python files
+*.py[co]
+__pycache__/
+# setup.py egg_info
+*.egg-info
+# emacs backup files
+*~
+
+# js tooling
+node_modules
+package-lock.json
+package.json
+
+.idea
+.vscode
